@@ -1,0 +1,19 @@
+
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Machine Learning data
+data/
+
+# MLflow experiment outputs
+mlruns/
+
+# Environment variables and secrets
+.env
+
+# Jupyter Notebook cache
+.ipynb_checkpoints/
